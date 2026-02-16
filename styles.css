@@ -11,6 +11,7 @@ input {
 }
 
 :root {
+  --main-color: rgb(0, 162, 255);
   --grey-color: rgb(231, 231, 231);
 
   font-family: "Roboto", sans-serif;
@@ -25,7 +26,7 @@ body {
 #sidebar {
   --header-logo-width: 3rem;
 
-  background-color: rgb(0, 162, 255);
+  background-color: var(--main-color);
   color:snow;
   font-size: 1.2rem;
   font-weight: bold;
@@ -64,23 +65,21 @@ body {
 
 #header {
   display: grid;
-  grid-template-rows: 80px 1fr;
+  grid-template-rows: 1fr 1.5fr;
   font-weight: bold;
 }
 
 .header-row {
-  border: 2px blue solid;
+  /* border: 2px blue solid; */
   display: flex;
   justify-content: space-between;
   padding: 0 48px;
-  gap: 84px;
-
+  
   img.icon {
     width: 24px;
   }
 
   img.profile {
-    width: 48px;
     border-radius: 50%;
   }
 }
@@ -91,15 +90,57 @@ body {
   gap: 24px;
 }
 
+.header-row:first-child {
+  gap: 68px;
+
+  img.profile {
+    width: 48px;
+  }
+}
+
 #search-bar {
   flex: 1 0 auto;
-
+  
   input {
     width: clamp(200px, 100%, 800px);
     background-color: var(--grey-color);
     border: none;
     border-radius: 12px;
     padding: 4px 12px;
+  }
+}
+
+#user-info {
+  display: grid;
+  grid-template: 40px 1fr / 60px 1fr;
+  gap: 0 16px;
+
+  img.profile {
+    grid-row: 1 / -1;
+    width: 100%;
+  }
+
+  span.small {
+    font-size: 0.8em;
+    align-self: end;
+  }
+
+  span.large {
+    font-size: 1.2em;
+    align-self: start;
+  }
+}
+
+.header-row:last-child {
+  gap: 24px;
+
+  button {
+    border: none;
+    border-radius: 16px;
+    background-color: var(--main-color);
+    color: snow;
+    padding: 8px 24px;
+    font-weight: bold;
   }
 }
 
