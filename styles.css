@@ -19,7 +19,7 @@ input {
 
 body {
   display: grid;
-  grid-template: 170px 1fr / minmax(min-content, 300px) 1fr;
+  grid-template: 150px 1fr / minmax(min-content, 300px) 1fr;
   min-height: 100vh;
 }
 
@@ -64,8 +64,10 @@ body {
 }
 
 #header {
+  --item-gap: 32px;
+
   display: grid;
-  grid-template-rows: 1fr 1.5fr;
+  grid-template-rows: 1fr 1.2fr;
   font-weight: bold;
 }
 
@@ -87,7 +89,7 @@ body {
 .header-row > div {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: var(--item-gap);
 }
 
 .header-row:first-child {
@@ -112,7 +114,7 @@ body {
 
 #user-info {
   display: grid;
-  grid-template: 40px 1fr / 60px 1fr;
+  grid-template: 0.9fr 1fr / 60px 1fr;
   gap: 0 16px;
 
   img.profile {
@@ -132,7 +134,7 @@ body {
 }
 
 .header-row:last-child {
-  gap: 24px;
+  gap: var(--item-gap);
 
   button {
     border: none;
