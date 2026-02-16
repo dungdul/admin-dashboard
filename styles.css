@@ -6,7 +6,13 @@
   margin: 0;
 }
 
+input {
+  font: inherit;
+}
+
 :root {
+  --grey-color: rgb(231, 231, 231);
+
   font-family: "Roboto", sans-serif;
 }
 
@@ -63,10 +69,40 @@ body {
 
 .header-row {
   border: 2px blue solid;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 48px;
+  gap: 84px;
+
+  img.icon {
+    width: 24px;
+  }
+
+  img.profile {
+    width: 48px;
+    border-radius: 50%;
+  }
 }
 
+.header-row > div {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+#search-bar {
+  flex: 1 0 auto;
+
+  input {
+    width: clamp(200px, 100%, 800px);
+    background-color: var(--grey-color);
+    border: none;
+    border-radius: 12px;
+    padding: 4px 12px;
+  }
+}
 
 #main-content {
-  background-color: rgb(235, 235, 235);
+  background-color: var(--grey-color);
 }
 
