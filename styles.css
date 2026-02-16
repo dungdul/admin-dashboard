@@ -1,20 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  font-family: "Roboto", sans-serif;
 }
 
 body {
-    display: grid;
-    grid-template: 150px 1fr / 400px 1fr;
-    min-height: 100vh;
+  display: grid;
+  grid-template: 150px 1fr / minmax(min-content, 300px) 1fr;
+  min-height: 100vh;
 }
 
 #sidebar {
-    background-color: rgb(0, 183, 255);
-    grid-row: 1 / -1;
+  --header-logo-width: 3rem;
+
+  background-color: rgb(0, 162, 255);
+  color:snow;
+  font-size: 1.2rem;
+  font-weight: bold;
+  grid-row: 1 / -1;
+  display: grid;
+  grid-template-rows: repeat(3, max-content);
+  gap: 3em 0;
+  padding: 24px;
 }
 
-#main-content {
-    background-color: rgb(235, 235, 235);
+#sidebar-header {
+  font-size: 1.6rem;
+  
+  img {
+    width: var(--header-logo-width);
+  }
 }
+
+.sidebar-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.sidebar-item {
+  display: grid;
+  grid-template-columns: var(--header-logo-width) 1fr;
+  gap: 1.2rem;
+  align-items: center;
+  
+  img {
+    filter: invert(100%);
+    width: 1.5rem;
+    justify-self: center;;
+  }
+}
+
+
+
+#main-content {
+  background-color: rgb(235, 235, 235);
+}
+
