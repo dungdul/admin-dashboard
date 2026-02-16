@@ -56,6 +56,14 @@ body {
   }
 }
 
+#header {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.header-row {
+  border: 2px blue solid;
+}
 
 
 #main-content {
