@@ -18,7 +18,7 @@ input {
 
 body {
   display: grid;
-  grid-template: 150px 1fr / minmax(min-content, 300px) 1fr;
+  grid-template: 170px 1fr / minmax(min-content, 300px) 1fr;
   min-height: 100vh;
 }
 
@@ -64,7 +64,8 @@ body {
 
 #header {
   display: grid;
-  grid-template-rows: repeat(2, 1fr);
+  grid-template-rows: 80px 1fr;
+  font-weight: bold;
 }
 
 .header-row {
