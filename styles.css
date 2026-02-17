@@ -13,6 +13,7 @@ input {
 :root {
   --main-color: rgb(0, 162, 255);
   --grey-color: rgb(231, 231, 231);
+  --grey-text-color: rgb(56, 56, 56);
 
   font-family: "Roboto", sans-serif;
 }
@@ -72,7 +73,6 @@ body {
 }
 
 .header-row {
-  /* border: 2px blue solid; */
   display: flex;
   justify-content: space-between;
   padding: 0 48px;
@@ -163,10 +163,6 @@ body {
 
 }
 
-#main-content > div {
-  border: 2px solid blue;
-}
-
 #project-container {
   grid-row: 1 / -1;
 }
@@ -181,17 +177,24 @@ body {
 .card {
   background-color: white;
   border-radius: 10px;
-  padding: 28px;
+
+  h2 {
+    font-weight: 500;
+  }
+
+  p {
+    color: var(--grey-text-color)
+  }
 }
 
 .project-card {
   border-left: 8px solid rgb(255, 196, 0);
   display: flex;
   flex-direction: column;
+  padding: 28px;
   
   h2 {
     font-size: 1.2rem;
-    font-weight: 600;
   }
 
   p {
@@ -211,6 +214,7 @@ body {
 }
 
 .announcement-card {
+  padding: 28px;
 
   h2 {
     font-size: 1.1rem;
@@ -233,6 +237,37 @@ body {
   }
 
   &:not(:last-child) {
-    border-bottom: 1px solid grey;
+    border-bottom: 2px solid var(--grey-color);
+  }
+}
+
+.trending-card {
+  padding: 18px;
+  display: grid;
+  gap: 18px;
+}
+
+.trending-section {
+  --profile-image-width: 42px;
+
+  display: grid;
+  grid-template: repeat(2, 1fr) / var(--profile-image-width) 1fr;
+  gap: 0 12px;
+
+  h2 {
+    font-size: 1rem;
+    align-self: end;
+  }
+
+  p {
+    align-self: start;
+  }
+
+  img {
+    width: var(--profile-image-width);
+    grid-row: 1 / -1;
+    justify-self: center;
+    align-self: center;
+    border-radius: 50%;
   }
 }
