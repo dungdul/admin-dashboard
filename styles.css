@@ -19,7 +19,7 @@ input {
 
 body {
   display: grid;
-  grid-template: 150px 1fr / minmax(min-content, 300px) 1fr;
+  grid-template: 150px 1fr / minmax(min-content, 250px) 1fr;
   min-height: 100vh;
 }
 
@@ -148,5 +148,15 @@ body {
 
 #main-content {
   background-color: var(--grey-color);
+  display: grid;
+  grid-template: repeat(2, 1fr) / 2fr 0.8fr;
+}
+
+#main-content > div {
+  border: 2px solid blue;
+}
+
+#project-container {
+  grid-row: 1 / -1;
 }
 
