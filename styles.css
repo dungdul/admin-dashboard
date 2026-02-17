@@ -147,12 +147,13 @@ body {
 }
 
 #main-content {
-  --gap: 16px;
+  --gap: 24px;
 
   background-color: var(--grey-color);
+  box-shadow: inset 0 1px 3px rgb(167, 167, 167);
   display: grid;
   grid-template: repeat(2, 1fr) / 2fr 0.8fr;
-  padding: 16px;
+  padding: var(--gap);
   gap: var(--gap);
 
   h1 {
@@ -251,7 +252,7 @@ body {
   --profile-image-width: 42px;
 
   display: grid;
-  grid-template: repeat(2, 1fr) / var(--profile-image-width) 1fr;
+  grid-template: repeat(2, min-content) / var(--profile-image-width) 1fr;
   gap: 0 12px;
 
   h2 {
