@@ -176,20 +176,23 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   grid-auto-rows: minmax(150px, auto);
   gap: var(--gap);
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.project-card {
+  border-left: 8px solid rgb(255, 196, 0);
+  display: flex;
+  flex-direction: column;
   
   h2 {
     font-size: 1.2rem;
     font-weight: 600;
   }
-}
-
-.project-card {
-  background-color: white;
-  border-radius: 10px;
-  border-left: 8px solid rgb(255, 196, 0);
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
 
   p {
     margin-bottom: 32px;
@@ -207,3 +210,29 @@ body {
   }
 }
 
+.announcement-card {
+
+  h2 {
+    font-size: 1.1rem;
+  }
+}
+
+.announcement-section {
+  --padding: 24px;
+
+  &:first-child {
+    padding-bottom: var(--padding);
+  }
+
+  &:not(:first-child, :last-child) {
+    padding: var(--padding) 0;
+  }
+
+  &:last-child {
+    padding-top: var(--padding)
+  }
+
+  &:not(:last-child) {
+    border-bottom: 1px solid grey;
+  }
+}
