@@ -36,6 +36,11 @@ body {
   grid-template-rows: repeat(3, max-content);
   gap: 3em 0;
   padding: 24px;
+
+  /* Make the sidebar sticky */
+  position: sticky;
+  top: 0px;
+  height: 100vh;
 }
 
 #sidebar-header {
